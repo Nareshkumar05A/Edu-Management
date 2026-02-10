@@ -1,0 +1,158 @@
+.pricing-section {
+  background: linear-gradient(135deg, #f5f7ff 0%, #eef1ff 100%);
+}
+
+.pricing-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.pricing-card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  position: relative;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.pricing-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.pricing-card.popular {
+  border-color: #4a6bff;
+  transform: scale(1.05);
+}
+
+.popular-badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #4a6bff;
+  color: white;
+  padding: 6px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.pricing-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.plan-name {
+  font-size: 1.8rem;
+  color: #1a1a2e;
+  margin-bottom: 15px;
+}
+
+.plan-price {
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #4a6bff;
+}
+
+.period {
+  font-size: 1rem;
+  color: #666;
+}
+
+.plan-description {
+  color: #666;
+  font-size: 1rem;
+  margin-top: 10px;
+}
+
+.plan-features {
+  margin-bottom: 30px;
+}
+
+.plan-features ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.plan-features li {
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.plan-features li:last-child {
+  border-bottom: none;
+}
+
+.feature-icon {
+  color: #4a6bff;
+  font-weight: bold;
+}
+
+.pricing-faq {
+  background: white;
+  border-radius: 20px;
+  padding: 50px;
+  margin-top: 60px;
+}
+
+.pricing-faq h3 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #1a1a2e;
+  font-size: 2rem;
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.faq-item {
+  background: #f8f9fa;
+  padding: 25px;
+  border-radius: 15px;
+  border-left: 4px solid #4a6bff;
+}
+
+.faq-item h4 {
+  margin: 0 0 15px 0;
+  color: #1a1a2e;
+  font-size: 1.2rem;
+}
+
+.faq-item p {
+  margin: 0;
+  color: #666;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .pricing-card.popular {
+    transform: none;
+  }
+  
+  .pricing-card {
+    padding: 30px 20px;
+  }
+  
+  .price {
+    font-size: 2.8rem;
+  }
+  
+  .pricing-faq {
+    padding: 30px 20px;
+  }
+}

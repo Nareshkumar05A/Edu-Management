@@ -1,0 +1,146 @@
+.security-section {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: white;
+}
+
+.security-section .section-header {
+  max-width: 800px;
+}
+
+.security-section .section-title {
+  color: white;
+}
+
+.security-section .section-description {
+  color: #b0b7d3;
+}
+
+.security-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin: 60px 0;
+}
+
+.security-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.security-card:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-5px);
+  border-color: #4a6bff;
+}
+
+.security-icon {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.security-title {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.security-description {
+  color: #b0b7d3;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.compliance-section {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.compliance-section h3 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: white;
+}
+
+.compliance-logos {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.compliance-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-icon {
+  width: 80px;
+  height: 80px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  transition: all 0.3s ease;
+}
+
+.compliance-logo:hover .logo-icon {
+  background: #4a6bff;
+  transform: scale(1.1);
+}
+
+.logo-name {
+  color: white;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.security-cta {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 60px;
+  margin-top: 60px;
+  text-align: center;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.cta-content h3 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.cta-content p {
+  color: #b0b7d3;
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .security-features {
+    grid-template-columns: 1fr;
+  }
+  
+  .compliance-logos {
+    gap: 30px;
+  }
+  
+  .security-cta {
+    padding: 40px 20px;
+  }
+  
+  .cta-content h3 {
+    font-size: 1.8rem;
+  }
+}

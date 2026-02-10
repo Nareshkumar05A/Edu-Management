@@ -1,0 +1,170 @@
+.reviews-section {
+  background: white;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.review-card {
+  background: #f8f9fa;
+  border-radius: 16px;
+  padding: 30px;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.review-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border-color: #4a6bff;
+}
+
+.review-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.reviewer-avatar {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #4a6bff, #6c8bff);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: white;
+  font-size: 1.5rem;
+}
+
+.reviewer-info {
+  flex: 1;
+}
+
+.reviewer-name {
+  margin: 0 0 5px 0;
+  color: #1a1a2e;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.reviewer-role {
+  margin: 0 0 3px 0;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.reviewer-institution {
+  margin: 0;
+  color: #4a6bff;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.review-rating {
+  color: #ffd700;
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.review-comment {
+  color: #333;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+.review-date {
+  color: #888;
+  font-size: 0.85rem;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  margin: 60px 0;
+  background: linear-gradient(135deg, #f5f7ff, #eef1ff);
+  padding: 40px;
+  border-radius: 20px;
+}
+
+.stats-grid .stat-value {
+  font-size: 3rem;
+  color: #4a6bff;
+  margin-bottom: 10px;
+  font-weight: 800;
+}
+
+.stats-grid .stat-label {
+  color: #666;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.trusted-by {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.trusted-by h3 {
+  margin-bottom: 40px;
+  color: #1a1a2e;
+  font-size: 2rem;
+}
+
+.institutions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.institution {
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  font-weight: 700;
+  color: #1a1a2e;
+  font-size: 1.2rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.institution:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  color: #4a6bff;
+}
+
+@media (max-width: 768px) {
+  .reviews-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .institutions-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .institutions-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
